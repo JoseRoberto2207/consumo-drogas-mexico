@@ -10,5 +10,8 @@
   y considerar el diseño muestral (`estrato`, `mi_upm`) para los errores estándar.
 - Fuentes y hallazgos de calidad de datos: `docs/fuentes.md`.
 - Trabajar en ramas `claude/...`; `main` se actualiza vía Pull Request.
-- Pipeline: `download` -> `encodat2025` (prevalencias) -> `validation` (vs. informe oficial).
+- Pipeline: `download` -> `comparacion` (prevalencias 2016 y 2025 + cambios) -> `validation`.
+  Cada encuesta (`encodat2016.py`, `encodat2025.py`) entrega columnas estándar
+  (`peso`, `estrato_var`, `upm`, `region`) e indicadores `"<sustancia> | <periodo>"`;
+  `prevalencias.tabla_por_region` hace el resto.
   Cualquier cambio en indicadores debe mantener `pytest` en verde (incluye la validación).

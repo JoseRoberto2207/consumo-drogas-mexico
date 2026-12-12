@@ -1,5 +1,9 @@
 """Compara nuestras estimaciones con las cifras publicadas en el informe oficial.
 
+La referencia son los cuadros del informe completo de la ENCODAT 2025 (INSP,
+diciembre de 2025), que trae cifras de 2016 y 2025 con la misma definición de
+regiones.
+
 Uso:
     python -m drogas_mx.validation
 """
@@ -8,16 +12,19 @@ from __future__ import annotations
 
 import pandas as pd
 
+from drogas_mx import encodat2016, encodat2025
 from drogas_mx.config import DATA_DIR, PROJECT_ROOT
-from drogas_mx.encodat2025 import load, prevalencias_por_region
 
-REFERENCE_PATH = DATA_DIR / "reference" / "oficial_encodat2025.csv"
+REFERENCE_PATH = DATA_DIR / "reference" / "oficial_encodat.csv"
 REPORT_PATH = PROJECT_ROOT / "docs" / "validacion.md"
 KEYS = ["sustancia", "periodo", "dominio"]
 
 
-def comparar(estimaciones: pd.DataFrame, oficial: pd.DataFrame | None = None) -> pd.DataFrame:
+def comparar(
+    estimaciones: pd.DataFrame, anio: int, oficial: pd.DataFrame | None = None
+) -> pd.DataFrame:
     oficial = pd.read_csv(REFERENCE_PATH) if oficial is None else oficial
+    oficial = oficial[oficial["anio"].eq(anio)]
     merged = oficial.merge(
         estimaciones[KEYS + ["pct", "ic_inf", "ic_sup"]],
         on=KEYS,
@@ -27,18 +34,14 @@ def comparar(estimaciones: pd.DataFrame, oficial: pd.DataFrame | None = None) ->
     )
     if merged["pct_nuestro"].isna().any():
         faltan = merged.loc[merged["pct_nuestro"].isna(), KEYS].to_dict("records")
-        raise KeyError(f"Indicadores sin estimación propia: {faltan}")
+        raise KeyError(f"Indicadores sin estimación propia ({anio}): {faltan}")
     merged["diferencia_pp"] = merged["pct_nuestro"] - merged["pct_oficial"]
     return merged
 
 
-def _markdown(tabla: pd.DataFrame) -> str:
+def _seccion(tabla: pd.DataFrame, anio: int) -> list[str]:
     lines = [
-        "# Validación contra el informe oficial de la ENCODAT 2025",
-        "",
-        "Generado con `python -m drogas_mx.validation`. Cifras en porcentaje de la",
-        "población de 12 a 65 años; la referencia son los cuadros del informe completo",
-        "del INSP (diciembre de 2025), que redondea a un decimal.",
+        f"## ENCODAT {anio}",
         "",
         f"- Indicadores comparados: **{len(tabla)}**",
         f"- Diferencia absoluta máxima: **{tabla['diferencia_pp'].abs().max():.2f} pp**",
@@ -53,30 +56,45 @@ def _markdown(tabla: pd.DataFrame) -> str:
             f"| {r.ic_inf_oficial:.1f}-{r.ic_sup_oficial:.1f} | {r.pct_nuestro:.2f} "
             f"| {r.ic_inf_nuestro:.1f}-{r.ic_sup_nuestro:.1f} | {r.diferencia_pp:+.2f} |"
         )
-    lines += [
+    return lines + [""]
+
+
+def _markdown(tablas: dict[int, pd.DataFrame]) -> str:
+    lines = [
+        "# Validación contra el informe oficial de la ENCODAT",
         "",
+        "Generado con `python -m drogas_mx.validation`. Cifras en porcentaje de la",
+        "población de 12 a 65 años. La referencia son los cuadros 1.1, 1.2, 1.5 y 1.7",
+        "del informe completo de la ENCODAT 2025 (INSP, diciembre de 2025), que trae",
+        "2016 y 2025 con la misma definición de regiones y redondea a un decimal.",
+        "",
+    ]
+    for anio, tabla in tablas.items():
+        lines += _seccion(tabla, anio)
+    lines += [
         "## Por qué no coinciden al 100%",
         "",
         "El INSP revisó a mano las respuestas abiertas (nombres de sustancias) y",
         "reclasificó algunos casos; esa corrección no viene en la base pública. La",
         "aproximamos excluyendo a quienes solo usaron la sustancia untada o \"no como",
-        "droga\" (ver `encodat2025.py`). Las drogas médicas no se validan todavía: su",
-        "revisión manual descartó medicamentos no psicoactivos (paracetamol, ibuprofeno…)",
-        "que requieren una clasificación propia.",
+        "droga\". Las drogas médicas no se validan todavía: su revisión manual descartó",
+        "medicamentos no psicoactivos (paracetamol, ibuprofeno…) que requieren una",
+        "clasificación propia.",
         "",
     ]
     return "\n".join(lines)
 
 
 def main() -> None:
-    tabla = comparar(prevalencias_por_region(load()))
-    REPORT_PATH.write_text(_markdown(tabla), encoding="utf-8")
-    print(
-        tabla[KEYS + ["pct_oficial", "pct_nuestro", "diferencia_pp"]].to_string(
-            index=False, float_format="%.2f"
-        )
-    )
-    print(f"\nDiferencia máxima: {tabla['diferencia_pp'].abs().max():.2f} pp -> {REPORT_PATH}")
+    tablas = {
+        2016: comparar(encodat2016.prevalencias_por_region(encodat2016.load()), 2016),
+        2025: comparar(encodat2025.prevalencias_por_region(encodat2025.load()), 2025),
+    }
+    REPORT_PATH.write_text(_markdown(tablas), encoding="utf-8")
+    for anio, tabla in tablas.items():
+        print(f"ENCODAT {anio}: {len(tabla)} indicadores, diferencia máxima "
+              f"{tabla['diferencia_pp'].abs().max():.2f} pp")
+    print(f"Reporte: {REPORT_PATH}")
 
 
 if __name__ == "__main__":

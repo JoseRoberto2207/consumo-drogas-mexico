@@ -68,13 +68,44 @@ alucinógenos, inhalables, heroína, fentanilo, estimulantes tipo metanfetamina
 ## 2. ENCODAT 2016-2017 (comparación en el tiempo)
 
 - Portal: https://encuestas.insp.mx/repositorio/encuestas/ENCODAT2016/
-- Descarga: `python -m drogas_mx.download encodat2016`
-- 56,877 registros. El CSV está **separado por `;`**.
-- Factor de expansión: `ponde_ss`. **No trae variable de región**, pero sí `entidad`,
-  así que se puede reconstruir la región para comparar con 2025.
-- Ojo: la definición de regiones y algunas preguntas cambiaron entre ediciones. Las
-  comparaciones deben limitarse a indicadores equivalentes (por ejemplo, "consumo
-  alguna vez en la vida" de cada droga).
+- Descarga: `python -m drogas_mx.download encodat2016` (base individual + base de hogares)
+- 56,877 registros, 12 a 65 años. Factor de expansión: `ponde_ss` (suma 85.3 millones).
+
+**Particularidades que se resolvieron (ver `encodat2016.py`)**
+
+- CSV separado por `;`, con BOM y decimales con coma.
+- **El diseño muestral no está en la base individual**: `est_var` (estratos) y
+  `code_upm` (UPM) vienen en la base de hogares. Se unen con `id_hogar` = `id_pers`
+  sin los dos últimos caracteres (100% de coincidencia).
+- Las preguntas de drogas vienen en **dos bloques** (`di1a` y `di1a2`, etc.). Cuenta
+  como consumo un Sí en cualquiera de los dos.
+- Códigos del modo de uso distintos a 2025: **6 = untada, 7 = no como droga**.
+- **Último año:** `di6` es Sí/No y **no se le pregunta a quien empezó a consumir en
+  los últimos 12 meses** (`di5_1` = Sí). Si no se les cuenta, la prevalencia sale a la
+  mitad (1.2% contra 2.7% oficial). En 2025 no hay este salto.
+- No hay variable de región: se construye desde la entidad con la definición 2025.
+- No existen las preguntas de fentanilo (no se puede comparar).
+
+**Validación:** 33 cifras de 2016 del informe 2025 se reproducen con una diferencia
+máxima de 0.13 pp, incluidos los intervalos de confianza.
+
+### Sinaloa
+
+**Sinaloa no se encuestó en 2025** por la inseguridad en el estado, para proteger a
+los equipos de campo, y su muestra se redistribuyó entre Chihuahua y Durango (nota
+del Cuadro Suplementario del informe). Para las cifras de 2016, el INSP lo deja en la
+región **Noroccidental**, y así se replica. Por eso la comparación 2016-2025 de esa
+región no cubre exactamente el mismo territorio; la tabla de comparación lo anota.
+
+### Criterio de significancia
+
+El informe da por significativo un cambio solo si los IC al 95% **no se traslapan**,
+un criterio conservador. El proyecto reporta ese criterio (`tendencia_inst`) y además
+una prueba z de la diferencia (`tendencia`), que es el estándar. Coinciden en la
+mayoría de los casos. Las diferencias están en cambios moderados (por ejemplo, el
+aumento en Norcentral, p = 0.02, que el criterio de traslape no detecta) y en
+estimaciones con confiabilidad baja. Cuando un año no tiene casos en la muestra, el
+cambio se marca como "no evaluable".
 
 ## 3. Fuentes complementarias (por evaluar)
 

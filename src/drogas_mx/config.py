@@ -73,7 +73,30 @@ ENCODAT_2016: dict[str, RemoteFile] = {
         "ENCODAT2016",
         f"{_E16}/02-Cuestionario individual/cuestionario_encodat_individual_2016_2017.Cuestionarios.pdf",
     ),
+    # La base individual de 2016 no trae el diseño muestral; está en la de hogares.
+    "hogar_csv": RemoteFile(
+        "ENCODAT2016",
+        f"{_E16}/01-Cuestionario de Hogar/01-Información sobre el hogar/ENCODAT_2016_2017_Hogar.csv.csv.zip",
+    ),
+    "hogar_catalogo": RemoteFile(
+        "ENCODAT2016",
+        f"{_E16}/01-Cuestionario de Hogar/01-Información sobre el hogar/ENCODAT_2016_2017_Hogar.Catálogo.xlsx",
+    ),
 }
+
+# Entidad (clave INEGI) -> región ENCODAT 2025. Sinaloa (25) se asigna a la región
+# Noroccidental, como en las cifras 2016 del informe 2025; en 2025 no se encuestó.
+ENTIDAD_A_REGION: dict[int, int] = {
+    2: 1, 3: 1, 26: 1,
+    8: 2, 10: 2, 25: 2,
+    5: 3, 19: 3,
+    24: 4, 28: 4,
+    1: 5, 6: 5, 14: 5, 18: 5, 32: 5,
+    9: 6,
+    11: 7, 13: 7, 15: 7, 17: 7, 21: 7, 22: 7, 29: 7,
+    12: 8, 16: 8, 20: 8, 30: 8,
+    4: 9, 7: 9, 23: 9, 27: 9, 31: 9,
+}  # fmt: skip
 
 DATASETS: dict[str, dict[str, RemoteFile]] = {
     "encodat2025": ENCODAT_2025,

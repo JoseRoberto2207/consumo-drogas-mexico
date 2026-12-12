@@ -43,6 +43,6 @@ def test_ultimo_anio_usa_categorias_1_a_5():
 def test_estimaciones_coinciden_con_el_informe_oficial():
     from drogas_mx.validation import comparar
 
-    tabla = comparar(e25.prevalencias_por_region(e25.load()))
+    tabla = comparar(e25.prevalencias_por_region(e25.load()), 2025)
     peor = tabla.loc[tabla["diferencia_pp"].abs().idxmax()]
     assert abs(peor["diferencia_pp"]) <= TOLERANCIA_PP, peor.to_dict()

@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 
 from drogas_mx.config import RAW_DIR, REGIONES_2025
-from drogas_mx.survey import Estimate, proportion
+from drogas_mx.prevalencias import tabla_por_region
 
 CSV_PATH = RAW_DIR / "encodat2025" / "ENCODAT_2025_ADOLESCENTES_ADULTOS.csv"
 
@@ -72,7 +72,9 @@ def load(path: Path = CSV_PATH) -> pd.DataFrame:
     df = df.copy()  # consolida los bloques internos tras convertir ~900 columnas
     # Estratos de varianza: región x estrato (los UPM están anidados en ambos).
     return df.assign(
+        peso=df[WEIGHT],
         estrato_var=df["region"] * 10 + df["estrato"],
+        upm=df[PSU],
         region_nombre=df["region"].map(REGIONES_2025),
     )
 
@@ -125,36 +127,9 @@ def indicadores(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(out, index=df.index)
 
 
-def estimar(df: pd.DataFrame, y: pd.Series, domain: pd.Series | None = None) -> Estimate:
-    return proportion(y, df[WEIGHT], df["estrato_var"], df[PSU], domain)
-
-
 def prevalencias_por_region(df: pd.DataFrame, ind: pd.DataFrame | None = None) -> pd.DataFrame:
     """Prevalencias (%) nacionales y por región para todos los indicadores."""
-    ind = indicadores(df) if ind is None else ind
-    dominios: dict[str, pd.Series | None] = {"Nacional": None}
-    dominios.update({nombre: df["region"].eq(r) for r, nombre in REGIONES_2025.items()})
-
-    rows = []
-    for col in ind.columns:
-        sustancia, periodo = (s.strip() for s in col.split("|"))
-        for nombre, mask in dominios.items():
-            e = estimar(df, ind[col], mask)
-            rows.append(
-                {
-                    "sustancia": sustancia,
-                    "periodo": periodo,
-                    "dominio": nombre,
-                    "pct": 100 * e.p,
-                    "ic_inf": 100 * e.ci_low,
-                    "ic_sup": 100 * e.ci_high,
-                    "poblacion": e.population,
-                    "n_muestra": e.n,
-                    "cv": e.cv,
-                    "confiabilidad": e.reliability,
-                }
-            )
-    return pd.DataFrame(rows)
+    return tabla_por_region(df, indicadores(df) if ind is None else ind)
 
 
 def main() -> None:

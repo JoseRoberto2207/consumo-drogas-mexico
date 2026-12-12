@@ -1,0 +1,211 @@
+sustancia,periodo,dominio,pct,ee,ic_inf,ic_sup,poblacion,n_muestra,cv,confiabilidad
+Cannabis,alguna vez,Nacional,8.6878,0.2362,8.2358,9.1621,7407369.6454,56877,0.0272,alta
+Cannabis,alguna vez,Península Norte,11.1133,0.6600,9.8840,12.4743,558855.0040,5534,0.0594,alta
+Cannabis,alguna vez,Noroccidental,8.9531,0.5668,7.9026,10.1279,529109.3058,5454,0.0633,alta
+Cannabis,alguna vez,Norcentral,9.4253,0.8257,7.9266,11.1729,557063.5606,3297,0.0876,alta
+Cannabis,alguna vez,Nororiental,7.5527,0.5447,6.5520,8.6921,330043.1553,3536,0.0721,alta
+Cannabis,alguna vez,Occidental,11.5526,0.8426,10.0009,13.3093,1038805.6039,8647,0.0729,alta
+Cannabis,alguna vez,Ciudad de México,9.1424,1.1228,7.1672,11.5940,611737.7335,1724,0.1228,alta
+Cannabis,alguna vez,Centro,8.1487,0.5206,7.1848,9.2291,2121134.5248,12453,0.0639,alta
+Cannabis,alguna vez,Centro Sur,6.9434,0.4497,6.1121,7.8782,970868.6860,7347,0.0648,alta
+Cannabis,alguna vez,Sur,8.2632,0.4601,7.4051,9.2108,689752.0714,8885,0.0557,alta
+Cannabis,último año,Nacional,2.1365,0.1117,1.9283,2.3667,1821620.8419,56877,0.0523,alta
+Cannabis,último año,Península Norte,3.3032,0.3617,2.6632,4.0905,166107.6576,5534,0.1095,alta
+Cannabis,último año,Noroccidental,2.5184,0.3060,1.9833,3.1931,148830.4940,5454,0.1215,alta
+Cannabis,último año,Norcentral,2.5511,0.4370,1.8211,3.5631,150777.8591,3297,0.1713,media
+Cannabis,último año,Nororiental,1.5817,0.2565,1.1501,2.1716,69115.9904,3536,0.1622,media
+Cannabis,último año,Occidental,2.7431,0.4352,2.0076,3.7378,246660.3964,8647,0.1586,media
+Cannabis,último año,Ciudad de México,2.5281,0.5672,1.6251,3.9131,169163.5864,1724,0.2244,media
+Cannabis,último año,Centro,1.9702,0.2242,1.5755,2.4611,512837.5998,12453,0.1138,alta
+Cannabis,último año,Centro Sur,1.6639,0.2180,1.2865,2.1497,232662.7275,7347,0.1310,alta
+Cannabis,último año,Sur,1.5031,0.2037,1.1519,1.9591,125464.5308,8885,0.1355,alta
+Cocaína,alguna vez,Nacional,3.2808,0.1477,3.0034,3.5829,2797277.9346,56877,0.0450,alta
+Cocaína,alguna vez,Península Norte,4.1273,0.4654,3.3057,5.1423,207549.8896,5534,0.1128,alta
+Cocaína,alguna vez,Noroccidental,5.2141,0.4881,4.3362,6.2581,308140.4408,5454,0.0936,alta
+Cocaína,alguna vez,Norcentral,2.9389,0.4117,2.2310,3.8626,173697.9466,3297,0.1401,alta
+Cocaína,alguna vez,Nororiental,3.0122,0.4234,2.2843,3.9625,131626.4254,3536,0.1406,alta
+Cocaína,alguna vez,Occidental,5.5826,0.8112,4.1898,7.4026,501988.4845,8647,0.1453,alta
+Cocaína,alguna vez,Ciudad de México,2.3078,0.4381,1.5884,3.3419,154416.7216,1724,0.1899,media
+Cocaína,alguna vez,Centro,2.4273,0.2685,1.9531,3.0132,631844.1979,12453,0.1106,alta
+Cocaína,alguna vez,Centro Sur,3.0671,0.2937,2.5408,3.6982,428859.6541,7347,0.0958,alta
+Cocaína,alguna vez,Sur,3.1047,0.2993,2.5688,3.7480,259154.1740,8885,0.0964,alta
+Cocaína,último año,Nacional,0.6929,0.0815,0.5501,0.8724,590757.7642,56877,0.1177,alta
+Cocaína,último año,Península Norte,0.6161,0.1878,0.3387,1.1184,30984.2672,5534,0.3049,baja
+Cocaína,último año,Noroccidental,0.8719,0.1865,0.5730,1.3248,51528.5299,5454,0.2139,media
+Cocaína,último año,Norcentral,0.6261,0.2157,0.3184,1.2275,37002.2802,3297,0.3445,baja
+Cocaína,último año,Nororiental,0.3888,0.1152,0.2174,0.6942,16988.5717,3536,0.2962,media
+Cocaína,último año,Occidental,1.4196,0.5601,0.6529,3.0590,127648.2167,8647,0.3946,baja
+Cocaína,último año,Ciudad de México,0.1831,0.1105,0.0561,0.5961,12253.8174,1724,0.6031,baja
+Cocaína,último año,Centro,0.6473,0.1418,0.4211,0.9937,168481.2718,12453,0.2191,media
+Cocaína,último año,Centro Sur,0.6509,0.1355,0.4325,0.9783,91006.5032,7347,0.2082,media
+Cocaína,último año,Sur,0.6573,0.1188,0.4610,0.9362,54864.3061,8885,0.1807,media
+Crack,alguna vez,Nacional,0.8652,0.0655,0.7458,1.0036,737713.5214,56877,0.0757,alta
+Crack,alguna vez,Península Norte,0.9523,0.2219,0.6026,1.5018,47888.1682,5534,0.2330,media
+Crack,alguna vez,Noroccidental,0.9222,0.2000,0.6025,1.4092,54500.4015,5454,0.2168,media
+Crack,alguna vez,Norcentral,0.9723,0.2174,0.6267,1.5056,57467.2275,3297,0.2236,media
+Crack,alguna vez,Nororiental,0.3987,0.1011,0.2424,0.6550,17420.6766,3536,0.2536,media
+Crack,alguna vez,Occidental,0.9379,0.1946,0.6241,1.4072,84334.0644,8647,0.2075,media
+Crack,alguna vez,Ciudad de México,1.0689,0.3441,0.5678,2.0034,71524.7978,1724,0.3219,baja
+Crack,alguna vez,Centro,0.8472,0.1438,0.6071,1.1810,220527.6080,12453,0.1698,media
+Crack,alguna vez,Centro Sur,0.7029,0.1246,0.4965,0.9945,98290.8515,7347,0.1773,media
+Crack,alguna vez,Sur,1.0274,0.1351,0.7937,1.3290,85759.7258,8885,0.1315,alta
+Crack,último año,Nacional,0.1761,0.0325,0.1226,0.2529,150120.0834,56877,0.1848,media
+Crack,último año,Península Norte,0.0651,0.0386,0.0203,0.2082,3272.6276,5534,0.5936,baja
+Crack,último año,Noroccidental,0.0609,0.0282,0.0245,0.1510,3598.4699,5454,0.4634,baja
+Crack,último año,Norcentral,0.3628,0.1535,0.1581,0.8301,21440.2103,3297,0.4232,baja
+Crack,último año,Nororiental,0.0690,0.0450,0.0192,0.2473,3015.7184,3536,0.6516,baja
+Crack,último año,Occidental,0.0740,0.0445,0.0227,0.2405,6650.4271,8647,0.6021,baja
+Crack,último año,Ciudad de México,0.4390,0.2977,0.1159,1.6480,29375.1227,1724,0.6781,baja
+Crack,último año,Centro,0.1819,0.0543,0.1012,0.3266,47341.3801,12453,0.2988,media
+Crack,último año,Centro Sur,0.1333,0.0492,0.0646,0.2747,18640.2988,7347,0.3692,baja
+Crack,último año,Sur,0.2011,0.0458,0.1287,0.3142,16785.8286,8885,0.2278,media
+Alucinógenos,alguna vez,Nacional,0.6850,0.0693,0.5617,0.8352,584076.0141,56877,0.1012,alta
+Alucinógenos,alguna vez,Península Norte,0.2125,0.0677,0.1138,0.3965,10686.1436,5534,0.3186,baja
+Alucinógenos,alguna vez,Noroccidental,0.7319,0.1699,0.4641,1.1525,43255.6955,5454,0.2321,media
+Alucinógenos,alguna vez,Norcentral,0.6670,0.2058,0.3639,1.2193,39420.5209,3297,0.3086,baja
+Alucinógenos,alguna vez,Nororiental,0.5141,0.1783,0.2602,1.0131,22463.5349,3536,0.3469,baja
+Alucinógenos,alguna vez,Occidental,1.1707,0.3318,0.6706,2.0359,105266.8354,8647,0.2835,media
+Alucinógenos,alguna vez,Ciudad de México,0.9841,0.2473,0.6008,1.6080,65846.5864,1724,0.2513,media
+Alucinógenos,alguna vez,Centro,0.6995,0.1523,0.4563,1.0710,182093.2331,12453,0.2177,media
+Alucinógenos,alguna vez,Centro Sur,0.6213,0.1409,0.3981,0.9684,86874.2671,7347,0.2268,media
+Alucinógenos,alguna vez,Sur,0.3375,0.0825,0.2089,0.5447,28169.1972,8885,0.2445,media
+Alucinógenos,último año,Nacional,0.1596,0.0374,0.1008,0.2524,136050.4811,56877,0.2341,media
+Alucinógenos,último año,Península Norte,0.0079,0.0079,0.0011,0.0558,395.8982,5534,0.9998,baja
+Alucinógenos,último año,Noroccidental,0.2198,0.1068,0.0847,0.5689,12989.6851,5454,0.4859,baja
+Alucinógenos,último año,Norcentral,0.1883,0.0928,0.0716,0.4941,11127.1167,3297,0.4929,baja
+Alucinógenos,último año,Nororiental,0.0423,0.0347,0.0085,0.2111,1847.3455,3536,0.8209,baja
+Alucinógenos,último año,Occidental,0.4195,0.2915,0.1072,1.6274,37719.9038,8647,0.6950,baja
+Alucinógenos,último año,Ciudad de México,0.3439,0.1578,0.1398,0.8435,23008.1337,1724,0.4588,baja
+Alucinógenos,último año,Centro,0.0795,0.0327,0.0356,0.1778,20699.3904,12453,0.4106,baja
+Alucinógenos,último año,Centro Sur,0.1472,0.0537,0.0719,0.3010,20583.3848,7347,0.3651,baja
+Alucinógenos,último año,Sur,0.0920,0.0478,0.0332,0.2544,7679.6228,8885,0.5193,baja
+Inhalables,alguna vez,Nacional,1.1171,0.0857,0.9610,1.2982,952431.9285,56877,0.0767,alta
+Inhalables,alguna vez,Península Norte,0.7579,0.2213,0.4272,1.3413,38114.2091,5534,0.2920,media
+Inhalables,alguna vez,Noroccidental,0.9169,0.2145,0.5792,1.4487,54186.0656,5454,0.2340,media
+Inhalables,alguna vez,Norcentral,1.5203,0.3288,0.9938,2.3193,89855.9602,3297,0.2163,media
+Inhalables,alguna vez,Nororiental,0.8184,0.1991,0.5077,1.3168,35761.9426,3536,0.2432,media
+Inhalables,alguna vez,Occidental,1.6540,0.3672,1.0689,2.5511,148728.9695,8647,0.2220,media
+Inhalables,alguna vez,Ciudad de México,1.5017,0.3609,0.9362,2.4005,100482.9333,1724,0.2403,media
+Inhalables,alguna vez,Centro,1.1236,0.1740,0.8290,1.5212,292468.3017,12453,0.1549,media
+Inhalables,alguna vez,Centro Sur,0.9152,0.1911,0.6074,1.3768,127966.7059,7347,0.2088,media
+Inhalables,alguna vez,Sur,0.7771,0.1539,0.5268,1.1450,64866.8406,8885,0.1981,media
+Inhalables,último año,Nacional,0.2485,0.0353,0.1880,0.3283,211846.2642,56877,0.1422,alta
+Inhalables,último año,Península Norte,0.0269,0.0148,0.0091,0.0793,1354.0186,5534,0.5510,baja
+Inhalables,último año,Noroccidental,0.1185,0.0483,0.0533,0.2632,7003.6280,5454,0.4073,baja
+Inhalables,último año,Norcentral,0.2857,0.1262,0.1202,0.6779,16887.5555,3297,0.4415,baja
+Inhalables,último año,Nororiental,0.2508,0.0887,0.1254,0.5011,10960.2911,3536,0.3535,baja
+Inhalables,último año,Occidental,0.3805,0.1729,0.1560,0.9253,34216.4949,8647,0.4544,baja
+Inhalables,último año,Ciudad de México,0.3952,0.1530,0.1849,0.8428,26445.8391,1724,0.3871,baja
+Inhalables,último año,Centro,0.2954,0.0733,0.1816,0.4801,76895.5964,12453,0.2480,media
+Inhalables,último año,Centro Sur,0.1817,0.0740,0.0817,0.4034,25402.5094,7347,0.4075,baja
+Inhalables,último año,Sur,0.1519,0.0407,0.0898,0.2567,12680.3313,8885,0.2679,media
+Heroína,alguna vez,Nacional,0.1705,0.0381,0.1101,0.2640,145381.6002,56877,0.2232,media
+Heroína,alguna vez,Península Norte,0.3889,0.1504,0.1820,0.8287,19555.3170,5534,0.3868,baja
+Heroína,alguna vez,Noroccidental,0.3449,0.1181,0.1762,0.6742,20382.6721,5454,0.3425,baja
+Heroína,alguna vez,Norcentral,0.0697,0.0555,0.0146,0.3311,4116.9406,3297,0.7961,baja
+Heroína,alguna vez,Nororiental,0.0365,0.0364,0.0051,0.2580,1593.3447,3536,0.9991,baja
+Heroína,alguna vez,Occidental,0.2922,0.1871,0.0831,1.0213,26270.6403,8647,0.6404,baja
+Heroína,alguna vez,Ciudad de México,0.0946,0.0789,0.0184,0.4837,6328.2051,1724,0.8339,baja
+Heroína,alguna vez,Centro,0.2079,0.0934,0.0861,0.5008,54109.1455,12453,0.4492,baja
+Heroína,alguna vez,Centro Sur,0.0572,0.0278,0.0220,0.1482,7993.2254,7347,0.4863,baja
+Heroína,alguna vez,Sur,0.0603,0.0464,0.0133,0.2722,5032.1095,8885,0.7698,baja
+Heroína,último año,Nacional,0.0273,0.0111,0.0123,0.0607,23250.6093,56877,0.4081,baja
+Heroína,último año,Península Norte,0.1291,0.1155,0.0223,0.7427,6492.2844,5534,0.8947,baja
+Heroína,último año,Noroccidental,0.1060,0.0570,0.0369,0.3040,6262.2791,5454,0.5381,baja
+Heroína,último año,Norcentral,0.0000,0.0000,0.0000,0.0000,0.0000,3297,inf,baja
+Heroína,último año,Nororiental,0.0000,0.0000,0.0000,0.0000,0.0000,3536,inf,baja
+Heroína,último año,Occidental,0.0034,0.0034,0.0005,0.0243,308.1053,8647,0.9999,baja
+Heroína,último año,Ciudad de México,0.0175,0.0176,0.0024,0.1255,1173.2428,1724,1.0044,baja
+Heroína,último año,Centro,0.0237,0.0228,0.0036,0.1564,6173.1529,12453,0.9629,baja
+Heroína,último año,Centro Sur,0.0203,0.0203,0.0029,0.1442,2841.5449,7347,1.0001,baja
+Heroína,último año,Sur,0.0000,0.0000,0.0000,0.0000,0.0000,8885,inf,baja
+Estimulantes tipo anfetamínico,alguna vez,Nacional,0.8768,0.0693,0.7509,1.0235,747555.6371,56877,0.0790,alta
+Estimulantes tipo anfetamínico,alguna vez,Península Norte,2.2487,0.3509,1.6545,3.0496,113079.0889,5534,0.1561,media
+Estimulantes tipo anfetamínico,alguna vez,Noroccidental,1.5772,0.2614,1.1388,2.1806,93207.1555,5454,0.1658,media
+Estimulantes tipo anfetamínico,alguna vez,Norcentral,0.5053,0.1618,0.2695,0.9454,29864.3654,3297,0.3203,baja
+Estimulantes tipo anfetamínico,alguna vez,Nororiental,0.5629,0.1754,0.3053,1.0354,24596.7412,3536,0.3116,baja
+Estimulantes tipo anfetamínico,alguna vez,Occidental,1.8090,0.3889,1.1853,2.7517,162667.5665,8647,0.2150,media
+Estimulantes tipo anfetamínico,alguna vez,Ciudad de México,0.7712,0.2571,0.4007,1.4794,51604.8416,1724,0.3334,baja
+Estimulantes tipo anfetamínico,alguna vez,Centro,0.5270,0.1140,0.3447,0.8049,137187.1116,12453,0.2164,media
+Estimulantes tipo anfetamínico,alguna vez,Centro Sur,0.7374,0.1362,0.5132,1.0585,103105.9101,7347,0.1847,media
+Estimulantes tipo anfetamínico,alguna vez,Sur,0.3863,0.0922,0.2419,0.6163,32242.8565,8885,0.2386,media
+Estimulantes tipo anfetamínico,último año,Nacional,0.2435,0.0325,0.1874,0.3163,207605.6224,56877,0.1335,alta
+Estimulantes tipo anfetamínico,último año,Península Norte,0.6329,0.1768,0.3658,1.0930,31827.0640,5534,0.2793,media
+Estimulantes tipo anfetamínico,último año,Noroccidental,0.5961,0.1669,0.3441,1.0307,35227.3301,5454,0.2800,media
+Estimulantes tipo anfetamínico,último año,Norcentral,0.1933,0.1097,0.0635,0.5868,11425.3035,3297,0.5675,baja
+Estimulantes tipo anfetamínico,último año,Nororiental,0.1804,0.1046,0.0578,0.5613,7883.4242,3536,0.5800,baja
+Estimulantes tipo anfetamínico,último año,Occidental,0.4927,0.1770,0.2434,0.9949,44306.7617,8647,0.3593,baja
+Estimulantes tipo anfetamínico,último año,Ciudad de México,0.1359,0.1140,0.0262,0.7010,9096.4079,1724,0.8386,baja
+Estimulantes tipo anfetamínico,último año,Centro,0.1643,0.0499,0.0906,0.2978,42774.1645,12453,0.3036,baja
+Estimulantes tipo anfetamínico,último año,Centro Sur,0.1565,0.0481,0.0856,0.2859,21884.9763,7347,0.3076,baja
+Estimulantes tipo anfetamínico,último año,Sur,0.0381,0.0245,0.0108,0.1341,3180.1902,8885,0.6424,baja
+Otras drogas,alguna vez,Nacional,0.0215,0.0124,0.0069,0.0666,18306.1285,56877,0.5780,baja
+Otras drogas,alguna vez,Península Norte,0.0413,0.0288,0.0105,0.1621,2077.9119,5534,0.6976,baja
+Otras drogas,alguna vez,Noroccidental,0.0000,0.0000,0.0000,0.0000,0.0000,5454,inf,baja
+Otras drogas,alguna vez,Norcentral,0.0500,0.0376,0.0114,0.2184,2953.7190,3297,0.7530,baja
+Otras drogas,alguna vez,Nororiental,0.0000,0.0000,0.0000,0.0000,0.0000,3536,inf,baja
+Otras drogas,alguna vez,Occidental,0.1122,0.1122,0.0158,0.7925,10091.1960,8647,0.9997,baja
+Otras drogas,alguna vez,Ciudad de México,0.0000,0.0000,0.0000,0.0000,0.0000,1724,inf,baja
+Otras drogas,alguna vez,Centro,0.0107,0.0066,0.0032,0.0356,2780.3728,12453,0.6139,baja
+Otras drogas,alguna vez,Centro Sur,0.0000,0.0000,0.0000,0.0000,0.0000,7347,inf,baja
+Otras drogas,alguna vez,Sur,0.0048,0.0048,0.0007,0.0343,402.9288,8885,1.0000,baja
+Otras drogas,último año,Nacional,0.0007,0.0005,0.0002,0.0029,601.9398,56877,0.7183,baja
+Otras drogas,último año,Península Norte,0.0000,0.0000,0.0000,0.0000,0.0000,5534,inf,baja
+Otras drogas,último año,Noroccidental,0.0000,0.0000,0.0000,0.0000,0.0000,5454,inf,baja
+Otras drogas,último año,Norcentral,0.0000,0.0000,0.0000,0.0000,0.0000,3297,inf,baja
+Otras drogas,último año,Nororiental,0.0000,0.0000,0.0000,0.0000,0.0000,3536,inf,baja
+Otras drogas,último año,Occidental,0.0000,0.0000,0.0000,0.0000,0.0000,8647,inf,baja
+Otras drogas,último año,Ciudad de México,0.0000,0.0000,0.0000,0.0000,0.0000,1724,inf,baja
+Otras drogas,último año,Centro,0.0023,0.0017,0.0006,0.0095,601.9398,12453,0.7187,baja
+Otras drogas,último año,Centro Sur,0.0000,0.0000,0.0000,0.0000,0.0000,7347,inf,baja
+Otras drogas,último año,Sur,0.0000,0.0000,0.0000,0.0000,0.0000,8885,inf,baja
+Cannabinoides sintéticos,alguna vez,Nacional,0.2661,0.0392,0.1994,0.3550,226892.5808,56877,0.1472,alta
+Cannabinoides sintéticos,alguna vez,Península Norte,0.3323,0.1383,0.1468,0.7504,16712.3523,5534,0.4163,baja
+Cannabinoides sintéticos,alguna vez,Noroccidental,0.3462,0.1026,0.1935,0.6184,20457.0410,5454,0.2964,media
+Cannabinoides sintéticos,alguna vez,Norcentral,0.3491,0.1580,0.1436,0.8462,20631.3853,3297,0.4528,baja
+Cannabinoides sintéticos,alguna vez,Nororiental,0.1924,0.0822,0.0832,0.4442,8407.9324,3536,0.4273,baja
+Cannabinoides sintéticos,alguna vez,Occidental,0.2425,0.1521,0.0709,0.8266,21807.6534,8647,0.6271,baja
+Cannabinoides sintéticos,alguna vez,Ciudad de México,0.3570,0.1604,0.1478,0.8598,23888.4943,1724,0.4494,baja
+Cannabinoides sintéticos,alguna vez,Centro,0.1648,0.0721,0.0699,0.3879,42905.6934,12453,0.4371,baja
+Cannabinoides sintéticos,alguna vez,Centro Sur,0.3494,0.1077,0.1909,0.6387,48855.2070,7347,0.3082,baja
+Cannabinoides sintéticos,alguna vez,Sur,0.2783,0.0844,0.1535,0.5040,23226.8216,8885,0.3034,baja
+Cocaína (incluye crack),alguna vez,Nacional,3.5369,0.1507,3.2530,3.8445,3015591.2279,56877,0.0426,alta
+Cocaína (incluye crack),alguna vez,Península Norte,4.3954,0.4837,3.5391,5.4471,221029.2326,5534,0.1100,alta
+Cocaína (incluye crack),alguna vez,Noroccidental,5.2562,0.4900,4.3747,6.3038,310631.9998,5454,0.0932,alta
+Cocaína (incluye crack),alguna vez,Norcentral,3.3136,0.4426,2.5477,4.2996,195845.6790,3297,0.1336,alta
+Cocaína (incluye crack),alguna vez,Nororiental,3.0890,0.4252,2.3560,4.0405,134982.7285,3536,0.1377,alta
+Cocaína (incluye crack),alguna vez,Occidental,5.9145,0.8031,4.5233,7.6991,531833.9520,8647,0.1358,alta
+Cocaína (incluye crack),alguna vez,Ciudad de México,3.0585,0.5271,2.1782,4.2790,204650.9126,1724,0.1724,media
+Cocaína (incluye crack),alguna vez,Centro,2.6032,0.2718,2.1204,3.1923,677612.9145,12453,0.1044,alta
+Cocaína (incluye crack),alguna vez,Centro Sur,3.2441,0.3012,2.7030,3.8893,453612.8646,7347,0.0928,alta
+Cocaína (incluye crack),alguna vez,Sur,3.4190,0.3136,2.8549,4.0898,285390.9443,8885,0.0917,alta
+Cocaína (incluye crack),último año,Nacional,0.8014,0.0868,0.6480,0.9906,683248.1285,56877,0.1083,alta
+Cocaína (incluye crack),último año,Península Norte,0.6812,0.1869,0.3976,1.1649,34256.8948,5534,0.2743,media
+Cocaína (incluye crack),último año,Noroccidental,0.9025,0.1874,0.6004,1.3547,53337.6113,5454,0.2077,media
+Cocaína (incluye crack),último año,Norcentral,0.8922,0.2871,0.4741,1.6727,52731.1338,3297,0.3218,baja
+Cocaína (incluye crack),último año,Nororiental,0.4118,0.1174,0.2354,0.7195,17997.0598,3536,0.2851,media
+Cocaína (incluye crack),último año,Occidental,1.4314,0.5601,0.6625,3.0650,128710.1444,8647,0.3913,baja
+Cocaína (incluye crack),último año,Ciudad de México,0.6023,0.3145,0.2159,1.6686,40301.6372,1724,0.5222,baja
+Cocaína (incluye crack),último año,Centro,0.7410,0.1464,0.5029,1.0906,192887.8918,12453,0.1975,media
+Cocaína (incluye crack),último año,Centro Sur,0.7275,0.1425,0.4953,1.0672,101719.3649,7347,0.1959,media
+Cocaína (incluye crack),último año,Sur,0.7344,0.1218,0.5304,1.0162,61306.3904,8885,0.1659,media
+Cualquier droga ilegal,alguna vez,Nacional,9.9158,0.2573,9.4228,10.4317,8454430.2317,56877,0.0260,alta
+Cualquier droga ilegal,alguna vez,Península Norte,11.9271,0.7014,10.6193,13.3717,599775.7508,5534,0.0588,alta
+Cualquier droga ilegal,alguna vez,Noroccidental,10.4349,0.6019,9.3127,11.6750,616681.0952,5454,0.0577,alta
+Cualquier droga ilegal,alguna vez,Norcentral,10.7847,0.9180,9.1129,12.7202,637406.6972,3297,0.0851,alta
+Cualquier droga ilegal,alguna vez,Nororiental,8.9129,0.5754,7.8476,10.1069,389479.2468,3536,0.0646,alta
+Cualquier droga ilegal,alguna vez,Occidental,13.8269,1.0845,11.8351,16.0928,1243318.6207,8647,0.0784,alta
+Cualquier droga ilegal,alguna vez,Ciudad de México,10.2823,1.1494,8.2379,12.7633,688006.9836,1724,0.1118,alta
+Cualquier droga ilegal,alguna vez,Centro,9.1096,0.5428,8.1001,10.2308,2371254.5540,12453,0.0596,alta
+Cualquier droga ilegal,alguna vez,Centro Sur,8.0742,0.4811,7.1800,9.0688,1128981.6088,7347,0.0596,alta
+Cualquier droga ilegal,alguna vez,Sur,9.3387,0.5090,8.3878,10.3852,779525.6746,8885,0.0545,alta
+Cualquier droga ilegal,último año,Nacional,2.6819,0.1300,2.4385,2.9489,2286658.3151,56877,0.0485,alta
+Cualquier droga ilegal,último año,Península Norte,3.7055,0.4158,2.9713,4.6125,186338.7908,5534,0.1122,alta
+Cualquier droga ilegal,último año,Noroccidental,3.0814,0.3258,2.5032,3.7881,182105.4978,5454,0.1057,alta
+Cualquier droga ilegal,último año,Norcentral,3.0712,0.4768,2.2625,4.1568,181519.4967,3297,0.1553,media
+Cualquier droga ilegal,último año,Nororiental,1.9962,0.2807,1.5142,2.6275,87230.3542,3536,0.1406,alta
+Cualquier droga ilegal,último año,Occidental,4.1488,0.6472,3.0504,5.6199,373062.7322,8647,0.1560,media
+Cualquier droga ilegal,último año,Ciudad de México,2.7450,0.5728,1.8197,4.1209,183672.5883,1724,0.2087,media
+Cualquier droga ilegal,último año,Centro,2.4163,0.2458,1.9786,2.9480,628976.0723,12453,0.1017,alta
+Cualquier droga ilegal,último año,Centro Sur,2.1382,0.2433,1.7099,2.6709,298982.1856,7347,0.1138,alta
+Cualquier droga ilegal,último año,Sur,1.9739,0.2283,1.5728,2.4749,164770.5971,8885,0.1157,alta
