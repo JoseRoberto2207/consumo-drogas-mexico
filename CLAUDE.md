@@ -1,0 +1,12 @@
+# Notas para Claude
+
+- Idioma del proyecto: español (código con nombres en español o inglés, docs en español).
+- El usuario es desarrollador .NET senior con Python intermedio: código tipado, modular, con pruebas.
+- Paquete en `src/drogas_mx/`; pruebas con `pytest` (`pythonpath = src` en pyproject).
+- `data/raw/` no se versiona: se regenera con `python -m drogas_mx.download --all`.
+- Unidad de análisis principal: las 9 regiones de la ENCODAT 2025 (`config.REGIONES_2025`).
+  Las estimaciones por estado no son confiables (muestras pequeñas).
+- Estimar siempre con el factor de expansión (`ponde_f` en 2025, `ponde_ss` en 2016)
+  y considerar el diseño muestral (`estrato`, `mi_upm`) para los errores estándar.
+- Fuentes y hallazgos de calidad de datos: `docs/fuentes.md`.
+- Trabajar en ramas `claude/...`; `main` se actualiza vía Pull Request.
