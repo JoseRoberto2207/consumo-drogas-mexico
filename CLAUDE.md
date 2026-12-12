@@ -10,3 +10,5 @@
   y considerar el diseño muestral (`estrato`, `mi_upm`) para los errores estándar.
 - Fuentes y hallazgos de calidad de datos: `docs/fuentes.md`.
 - Trabajar en ramas `claude/...`; `main` se actualiza vía Pull Request.
+- Pipeline: `download` -> `encodat2025` (prevalencias) -> `validation` (vs. informe oficial).
+  Cualquier cambio en indicadores debe mantener `pytest` en verde (incluye la validación).

@@ -50,6 +50,21 @@ INSP junto con la CONASAMA y el INPRF.
 alucinógenos, inhalables, heroína, fentanilo, estimulantes tipo metanfetamina
 (cristal, éxtasis), además de medicamentos fuera de prescripción (sección DM), alcohol (AL) y tabaco (TB).
 
+**Decisiones para replicar los indicadores oficiales**
+
+- Las definiciones vienen del *Cuadro Suplementario 1* del informe completo.
+- El INSP revisó a mano las respuestas abiertas y reclasificó casos, algo que no está
+  en la base pública. Se aproxima excluyendo a quien **solo** usó la sustancia
+  "untada o frotada" o "no como droga" (pregunta DI3). Así se eliminan casos como
+  el *mariguanol* y las pomadas. Sin esta regla, el cannabis daba 12.8% (oficial: 12.0%).
+- "Cocaína" en los cuadros oficiales incluye crack.
+- Fentanilo: el indicador oficial de "cualquier droga ilegal alguna vez" no lo
+  incluye, pero el de "último año" sí. Se replica igual.
+- **Drogas médicas: pendiente.** Sin la revisión manual salen en 3.4% contra 2.5% oficial,
+  porque se cuelan medicamentos no psicoactivos (paracetamol, ibuprofeno, melatonina).
+  Requiere clasificar los nombres de medicamentos.
+- Estratos de varianza: región × estrato. Los IC nacionales coinciden con los oficiales.
+
 ## 2. ENCODAT 2016-2017 (comparación en el tiempo)
 
 - Portal: https://encuestas.insp.mx/repositorio/encuestas/ENCODAT2016/
