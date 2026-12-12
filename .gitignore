@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos descargados (se regeneran con los scripts)
+data/raw/
+data/interim/
+
+# Sistema
+.DS_Store
+*.egg-info/
