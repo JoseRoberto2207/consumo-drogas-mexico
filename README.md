@@ -13,6 +13,13 @@ y Tabaco (ENCODAT)** 2025 y 2016-2017.
 3. ¿Cómo cambió el consumo entre 2016 y 2025?
 4. ¿A qué edad se empieza a consumir y cómo difiere entre regiones?
 
+## Tablero interactivo
+
+[`tablero/index.html`](tablero/index.html) es una sola página autocontenida: se abre
+con doble clic en cualquier navegador, sin servidor ni conexión. Incluye un mapa de
+mosaicos por estado (coloreado por región), la gráfica de cambio 2016-2025 con
+intervalos de confianza y la tabla completa, con filtros por sustancia, periodo y año.
+
 ## Estructura
 
 ```
@@ -22,7 +29,8 @@ y Tabaco (ENCODAT)** 2025 y 2016-2017.
 ├── docs/
 │   └── fuentes.md    # descripción de las fuentes y decisiones metodológicas
 ├── notebooks/        # exploración y narrativa del análisis
-├── src/drogas_mx/    # código reutilizable (descarga, limpieza, estimación)
+├── src/drogas_mx/    # código reutilizable (descarga, limpieza, estimación, tablero)
+├── tablero/          # tablero interactivo generado (index.html)
 └── tests/            # pruebas con pytest
 ```
 
@@ -38,6 +46,7 @@ pip install -r requirements.txt -e .
 python -m drogas_mx.download --all # descarga ENCODAT 2025 y 2016-2017 (~250 MB)
 python -m drogas_mx.comparacion    # prevalencias 2016 y 2025 + cambios -> data/processed/
 python -m drogas_mx.validation     # compara contra el informe oficial -> docs/validacion.md
+python -m drogas_mx.tablero        # genera el tablero interactivo -> tablero/index.html
 pytest                             # corre las pruebas
 ```
 

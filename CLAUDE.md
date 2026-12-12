@@ -15,3 +15,6 @@
   (`peso`, `estrato_var`, `upm`, `region`) e indicadores `"<sustancia> | <periodo>"`;
   `prevalencias.tabla_por_region` hace el resto.
   Cualquier cambio en indicadores debe mantener `pytest` en verde (incluye la validación).
+- Tablero: `python -m drogas_mx.tablero` llena `src/drogas_mx/templates/tablero.html`
+  con los CSV de `data/processed` -> `tablero/index.html`. Publicado como artifact
+  privado (slug ce0d0e69-7851-4546-b6ef-6ed55bc8a3c4); al regenerarlo, republicar ese mismo.
